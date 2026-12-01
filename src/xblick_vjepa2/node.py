@@ -21,7 +21,7 @@ still becomes an input), it publishes, stamped as the clip's newest frame and in
   class_id and its probability (softmax over all classes) as score; not with --no-labels
 
 Clips per second, the time from the newest frame to the results and how many frames could not make a clip (a gap in
-the stream, or not yet a clip's time since the start) go to ``<camera>/diagnostics`` (status ``vjepa2``) once a second.
+the stream, or not yet a clip's time since the start) go to ``/diagnostics`` (status ``vjepa2``) once a second.
 
 Weights (weights.py; in the node's cache directory ~/.cache/xblick/vjepa2, or --weights-dir): a missing checkpoint file
 is downloaded at the start, before the model loads; --no-download ends the node instead. ``xblick-vjepa2 --download-only

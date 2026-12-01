@@ -26,7 +26,7 @@ frame of the clip and the camera frame of that frame.
 | --- | --- | --- |
 | `<camera>/vjepa2/tokens` | image stream, encoding `16FC1` | the last tokens of the encoder as a matrix of N x 1024 float16 values, one row per token. N is 2048 for a clip of 16 frames. |
 | `<camera>/vjepa2/actions` | `vision_msgs/Classification` | the `--top` classes of the head, the best first. `class_id` is the label, and `score` is its probability. |
-| `<camera>/diagnostics` | `diagnostic_msgs/DiagnosticArray` | status `vjepa2` once per second: clips and frames per second, ms from the newest frame to the results, frames without a clip, restarts, clips skipped for `--max-hz` |
+| `/diagnostics` | `diagnostic_msgs/DiagnosticArray` | status `vjepa2` once per second: clips and frames per second, ms from the newest frame to the results, frames without a clip, restarts, clips skipped for `--max-hz` |
 
 The node publishes the tokens only while a subscriber exists. It does not publish actions with `--no-labels`.
 `xblick rerun` shows the actions as a text log. `--node` changes the `vjepa2` part of the topics.

@@ -46,7 +46,7 @@ tools/setup.sh                                     # uv sync --frozen, then xbli
   `~/.cache/xblick/vjepa2/.download.lock`. Never let a partial or unchecked file get its final name. No fallbacks.
 - `--checkpoint` takes a name of `CHECKPOINTS` or a directory saved with `save_pretrained` (nothing downloaded).
 - Do not reorder the tokens for the transport.
-- Durchblick pin: `xblick>=0.5.14,<0.6` (the core's Python package).
+- Durchblick pin: `xblick>=0.6,<0.7` (the core's Python package).
 - 120 columns. Docstrings say what, comments say why.
 - Update `README.md` and `docs/` with every change of behaviour.
 - Run GPU tests and live checks in the background with `timeout`. Stop them by PID.
@@ -93,7 +93,7 @@ tools/setup.sh                                     # uv sync --frozen, then xbli
 | Input | `<camera>/color` (`--color`): `rgb8`, `rgba8`, `bgr8`, `bgra8`, `mono8` |
 | Tokens | `<camera>/vjepa2/tokens`, image stream `16FC1`, 2048 x 1024 float16, order time-row-column, oldest first |
 | Actions | `<camera>/vjepa2/actions`, `vision_msgs/Classification`, `--top` 5 |
-| Diagnostics | `<camera>/diagnostics`, status `vjepa2`, once per second |
+| Diagnostics | `/diagnostics`, status `vjepa2`, once per second |
 | Clip | `--frames` 16, `--fps` 8 (2 s), picked by stamp |
 | `--checkpoint` | `ssv2` (`facebook/vjepa2-vitl-fpc16-256-ssv2`, fixed revision in `weights.CHECKPOINTS`) |
 | `--max-hz` | none (every clip) |
